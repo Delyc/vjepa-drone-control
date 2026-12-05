@@ -1,0 +1,25 @@
+# Virtual environments
+.venv/
+.venv_py39_backup/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Training outputs
+checkpoints/
+logs/
+*.pt
+*.pth
+*.ckpt
+*.out
+*.err
+
+# Datasets
+data/
+
+# External repositories
+/tadt-duckiedrone
+
+# System files
+.DS_Store
