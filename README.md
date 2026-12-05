@@ -22,23 +22,23 @@ real-time flight control and sensor-based obstacle detection
 in a simulated environment.
 
 
-
 ## System Architecture
+
 
 ```mermaid
 flowchart TD
-    A[Live Camera Feed] --> B[Video Preprocessing]
-    B --> C[Frozen V-JEPA 2 Encoder]
-    C --> D[Spatiotemporal Representations]
-    D --> E[Attentive Probe]
-    E --> F[Gesture Classification]
-    E --> G[Speed Classification]
-    F --> H[Flight Controller]
+    A["Camera Feed"] --> B["Video Processing"]
+    B --> C["Frozen V-JEPA 2<br/>Encoder"]
+    C --> D["Spatiotemporal<br/>Embeddings"]
+    D --> E["Attentive Probe"]
+    E --> F["Gesture Head"]
+    E --> G["Speed Head"]
+    F --> H["Flight Controller"]
     G --> H
-    I[ToF Sensors] --> H
-    H --> J[ROS 2 / MAVROS]
-    J --> K[PX4 Autopilot]
-    K --> L[Drone]
+    I["ToF Sensors"] --> H
+    H --> J["ROS 2 / MAVROS"]
+    J --> K["PX4 Autopilot"]
+    K --> L["Drone"]
 ```
 ## Methodology
 
